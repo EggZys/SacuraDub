@@ -1,0 +1,22 @@
+# Virtual environments
+venv_clean/
+
+# Output and temporary data
+output/
+uploads/
+
+# Secrets and local config
+.env
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Logs and backups
+*.log
+*.zip
+
+# Editor directories
+.vscode/
+.idea/

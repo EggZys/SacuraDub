@@ -1,0 +1,8 @@
+{
+  "whisper_model": "large-v3",
+  "language": "",
+  "ollama_model": "qwen2.5:14b",
+  "hf_token": "your_hf_token_here",
+  "no_tts": false,
+  "bg_volume": 15
+}
